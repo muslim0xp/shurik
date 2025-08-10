@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navvbar{
+background-color:#ABA5A5;
+padding: 10px 0;
+}
+
+.container{
+max-width: 1220px;
+margin: 0 auto;
+
+}
+.wrapper{
+display: flex;
+justify-content: space-between;
+align-items:center;
+}
+
+.chap{
+display: flex;
+} 
+ul{
+     display: flex;
+     list-style: none;
+     gap: 70px;
+    align-items: center;
+    margin-left: 60px;
+
+}
+button{
+    margin-left: 550px;
+  width: 183px;
+height: 36px;
+border-radius: 20px;
+background-color: #D9D9D9;
+border: none;
+ transition: 0.02;
+}
+button:hover{
+ background-color: red;
+ color: white;
+}
+a{
+    text-decoration: none;
+    color: black;
+    transition: 0.02;
+}
+a:hover{
+color: red;
+}
+.qator2{
+background-color:#f9f6f6;
+padding:  10px 600px;
+display: flex;
+margin: 50px 70px;
+border-radius: 50px;
+width: 794px;
+height: 123px;
+}
+.container2{
+display: flex;
+justify-content: space-between;
+align-items:center;
+
+}
+.orta{
+    display: flex;
+}
+.card{
+    width: 350px;
+height: 500px;
+background-color: #D9D9D9;
+border-radius: 20px;
+text-align: center;
+transition: 0.03;
+}
+.card:hover{
+    background-color:blue;
+    color: white;
+}
+.card h1,h2,button{
+    margin-top: 30px;
+}
+.carta{
+    margin-left: 60px;
+    background-color: #00000066;
+    border-radius: 1px solid #000000;
+}
+.cartalar{
+
+}
